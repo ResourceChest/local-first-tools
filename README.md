@@ -104,6 +104,7 @@ This list collects the best tools that respect these principles -- from note-tak
 | Tool | Description | Platform | Open Source |
 |---|-------|-------|:--------:|
 | [Krita](https://krita.org/) | Professional digital painting application. Fully offline with brush engines, animation tools, and HDR support. | Win/Mac/Linux | Yes |
+| [CamSwitch](https://camswitch.app/) | Record multiple cameras and your screen, then edit and export files locally. Paid activation requires internet once. | macOS | No |
 | [GIMP](https://www.gimp.org/) | Powerful image editing and manipulation. A free, local alternative to Photoshop with decades of development. | Win/Mac/Linux | Yes |
 | [Kdenlive](https://github.com/KDE/kdenlive) | Non-linear video editor with multi-track editing, effects, and transitions. All processing happens locally. | Win/Mac/Linux | Yes |
 | [Audacity](https://github.com/audacity/audacity) | Multi-track audio editor and recorder. Record, edit, and export audio entirely offline. | Win/Mac/Linux | Yes |
