@@ -105,6 +105,7 @@ This list collects the best tools that respect these principles -- from note-tak
 |---|-------|-------|:--------:|
 | [Krita](https://krita.org/) | Professional digital painting application. Fully offline with brush engines, animation tools, and HDR support. | Win/Mac/Linux | Yes |
 | [GIMP](https://www.gimp.org/) | Powerful image editing and manipulation. A free, local alternative to Photoshop with decades of development. | Win/Mac/Linux | Yes |
+| [ImageX Media Suite](https://profilehub-app.github.io/imagex/) | Browse local photos and videos in an on-device library and timeline. Remote sources require a connection. | Windows | No |
 | [Kdenlive](https://github.com/KDE/kdenlive) | Non-linear video editor with multi-track editing, effects, and transitions. All processing happens locally. | Win/Mac/Linux | Yes |
 | [Audacity](https://github.com/audacity/audacity) | Multi-track audio editor and recorder. Record, edit, and export audio entirely offline. | Win/Mac/Linux | Yes |
 | [Blender](https://www.blender.org/) | Complete 3D creation suite -- modeling, animation, rendering, compositing, and video editing. Fully local. | Win/Mac/Linux | Yes |
