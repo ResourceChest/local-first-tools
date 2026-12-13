@@ -56,6 +56,7 @@ This list collects the best tools that respect these principles -- from note-tak
 |---|-------|-------|:--------:|
 | [LibreOffice](https://www.libreoffice.org/) | Full-featured office suite (docs, spreadsheets, presentations) that works entirely with local files. No cloud required. | Win/Mac/Linux | Yes |
 | [CryptPad](https://github.com/cryptpad/cryptpad) | E2E encrypted collaborative document suite (docs, sheets, presentations, kanban). Self-hostable with zero-knowledge architecture. | Web (self-hosted) | Yes |
+| [TypeNod](https://typenod.com/) | Mac input method with on-device translation previews and confirmation before insertion. Works offline after translation resources are downloaded; paid US$9.90 lifetime license, no free trial. | Mac (macOS 26+) | No |
 | [Typst](https://github.com/typst/typst) | Modern typesetting system and alternative to LaTeX. Compiles locally, produces beautiful documents from markup. | Win/Mac/Linux | Yes |
 | [Mark Text](https://github.com/marktext/marktext) | Simple and elegant open-source Markdown editor with live preview. Distraction-free writing with local file storage. | Win/Mac/Linux | Yes |
 
