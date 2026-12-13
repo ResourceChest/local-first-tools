@@ -48,7 +48,7 @@ This list collects the best tools that respect these principles -- from note-tak
 | [Zettlr](https://github.com/Zettlr/Zettlr) | Markdown editor built for academics and researchers. Integrates with Zotero, supports citations, and stores everything locally. | Win/Mac/Linux | Yes |
 | [Anytype](https://anytype.io/) | Local-first, E2E encrypted workspace for notes, tasks, and databases. Data lives on your device with optional P2P sync. | Win/Mac/Linux/Mobile | Yes |
 | [SiYuan](https://github.com/siyuan-note/siyuan) | Local-first personal knowledge management system with block-level referencing, E2E encrypted sync, and a built-in database. | Win/Mac/Linux/Mobile | Yes |
-| [Trilium Notes](https://github.com/zadam/trilium) | Hierarchical note-taking application designed for building large personal knowledge bases. Self-hosted with optional sync. | Win/Mac/Linux | Yes |
+| [Trilium Notes](https://github.com/TriliumNext/Trilium) | Hierarchical note-taking application designed for building large personal knowledge bases. Self-hosted with optional sync. | Win/Mac/Linux | Yes |
 
 ## Writing & Documents
 
@@ -64,7 +64,7 @@ This list collects the best tools that respect these principles -- from note-tak
 | Tool | Description | Platform | Open Source |
 |---|-------|-------|:--------:|
 | [Todoist](https://todoist.com/) | Popular task manager with a robust offline mode. Tasks sync when connectivity returns. | Win/Mac/Linux/Mobile/Web | No |
-| [Super Productivity](https://github.com/johannesjo/super-productivity) | Open-source time tracker and to-do list with Jira/GitHub/GitLab integration. All data stored locally by default. | Win/Mac/Linux/Mobile | Yes |
+| [Super Productivity](https://github.com/super-productivity/super-productivity) | Open-source time tracker and to-do list with Jira/GitHub/GitLab integration. All data stored locally by default. | Win/Mac/Linux/Mobile | Yes |
 | [Vikunja](https://github.com/go-vikunja/vikunja) | Open-source to-do and project management application. Self-hostable with lists, kanban boards, and Gantt charts. | Web (self-hosted) | Yes |
 | [Taskwarrior](https://github.com/GothenburgBitFactory/taskwarrior) | Command-line task management tool. All data stored in local files. Powerful filtering, reporting, and scripting. | Win/Mac/Linux | Yes |
 | [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | Open-source Notion alternative built with Flutter and Rust. Local-first with optional self-hosted sync. | Win/Mac/Linux/Mobile | Yes |
@@ -93,10 +93,10 @@ This list collects the best tools that respect these principles -- from note-tak
 |---|-------|-------|:--------:|
 | [Git](https://git-scm.com/) | The original local-first tool. Distributed version control with full repo history on every machine. | Win/Mac/Linux | Yes |
 | [SQLite](https://www.sqlite.org/) | Serverless, zero-configuration, self-contained SQL database engine. The most widely deployed database in the world -- and it runs entirely on your machine. | Win/Mac/Linux | Yes |
-| [PouchDB](https://github.com/pouchdb/pouchdb) / [CouchDB](https://github.com/apache/couchdb) | Local-first database that syncs. PouchDB runs in the browser; CouchDB handles the server side. Built-in conflict resolution. | Win/Mac/Linux/Web | Yes |
+| [PouchDB](https://github.com/apache/pouchdb) / [CouchDB](https://github.com/apache/couchdb) | Local-first database that syncs. PouchDB runs in the browser; CouchDB handles the server side. Built-in conflict resolution. | Win/Mac/Linux/Web | Yes |
 | [Automerge](https://github.com/automerge/automerge) | CRDT library for building local-first collaborative applications. Automatic conflict-free merging across devices. | Win/Mac/Linux/Web | Yes |
 | [Yjs](https://github.com/yjs/yjs) | High-performance CRDT framework for real-time collaboration. Powers local-first editing in many apps. | Web | Yes |
-| [ElectricSQL](https://github.com/electric-sql/electric) | Local-first sync layer for PostgreSQL. Keep a local SQLite database in sync with Postgres, with offline support and conflict resolution. | Win/Mac/Linux/Web | Yes |
+| [ElectricSQL](https://github.com/neondatabase/electric) | Local-first sync layer for PostgreSQL. Keep a local SQLite database in sync with Postgres, with offline support and conflict resolution. | Win/Mac/Linux/Web | Yes |
 | [Dolt](https://github.com/dolthub/dolt) | Git for data -- a SQL database with version control. Branch, merge, diff, and clone your data like source code. | Win/Mac/Linux | Yes |
 
 ## Media & Creative
