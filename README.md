@@ -56,6 +56,7 @@ This list collects the best tools that respect these principles -- from note-tak
 |---|-------|-------|:--------:|
 | [LibreOffice](https://www.libreoffice.org/) | Full-featured office suite (docs, spreadsheets, presentations) that works entirely with local files. No cloud required. | Win/Mac/Linux | Yes |
 | [CryptPad](https://github.com/cryptpad/cryptpad) | E2E encrypted collaborative document suite (docs, sheets, presentations, kanban). Self-hostable with zero-knowledge architecture. | Web (self-hosted) | Yes |
+| [EB-1A, EB-2 NIW & O-1 Evidence Toolkit](https://github.com/EliteBizTeam/eb1a-niw-o1-evidence-kit) | Organize supporting records offline and export editable Word documents. Editorial content has separate terms. | Desktop browser (offline) | Yes (MIT code only) |
 | [Typst](https://github.com/typst/typst) | Modern typesetting system and alternative to LaTeX. Compiles locally, produces beautiful documents from markup. | Win/Mac/Linux | Yes |
 | [Mark Text](https://github.com/marktext/marktext) | Simple and elegant open-source Markdown editor with live preview. Distraction-free writing with local file storage. | Win/Mac/Linux | Yes |
 
