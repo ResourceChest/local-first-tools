@@ -108,6 +108,7 @@ This list collects the best tools that respect these principles -- from note-tak
 | [Kdenlive](https://github.com/KDE/kdenlive) | Non-linear video editor with multi-track editing, effects, and transitions. All processing happens locally. | Win/Mac/Linux | Yes |
 | [Audacity](https://github.com/audacity/audacity) | Multi-track audio editor and recorder. Record, edit, and export audio entirely offline. | Win/Mac/Linux | Yes |
 | [Blender](https://www.blender.org/) | Complete 3D creation suite -- modeling, animation, rendering, compositing, and video editing. Fully local. | Win/Mac/Linux | Yes |
+| [ClefInk](https://kikuai.dev/apps/codacarry/) | Compare editions of a sheet music PDF and transfer selected rehearsal marks to a new copy. The scores stay on your Mac. | Mac | No |
 
 ## Password & Security
 
