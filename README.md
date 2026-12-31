@@ -68,7 +68,6 @@ This list collects the best tools that respect these principles -- from note-tak
 | [Vikunja](https://github.com/go-vikunja/vikunja) | Open-source to-do and project management application. Self-hostable with lists, kanban boards, and Gantt charts. | Web (self-hosted) | Yes |
 | [Taskwarrior](https://github.com/GothenburgBitFactory/taskwarrior) | Command-line task management tool. All data stored in local files. Powerful filtering, reporting, and scripting. | Win/Mac/Linux | Yes |
 | [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | Open-source Notion alternative built with Flutter and Rust. Local-first with optional self-hosted sync. | Win/Mac/Linux/Mobile | Yes |
-
 | [Taskuary](https://github.com/ldbumble/taskuary) | Local work inbox for email, chats, and tickets with agent-drafted replies you can review. Supports local models through Ollama. | Win/Mac/Linux | Yes |
 
 ## Communication
